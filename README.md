@@ -16,7 +16,7 @@ The programs show:
   Contains the function `hello()` that prints a message.
 
 - `kassab2.c`  
-  Contains `main()` that calls `hello()`. When linked with `Marwan1.c`, they form one program.
+  Contains `main()` that calls `hello()`. When linked with `kassab1.c`, they form one program.
 
 - `simple_program.c`  
   A small program used to check which shared libraries are loaded with `ldd`.
